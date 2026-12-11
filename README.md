@@ -32,3 +32,28 @@ Keep `words.txt` in the same folder as `hangman.py`.
 
 ### What I Learned
 Modular functions, string handling, sets, loops and input validation.
+## Task 2: File Organizer
+
+A Python script that automatically sorts files in a folder into subfolders based on their file type, and records every move in a log file.
+
+### Features
+- Scans a folder and groups files by extension
+- Creates subfolders (Images, Documents, Videos, Audio, etc.)
+- Moves each file into the matching subfolder
+- Writes every action to `organizer_log.txt`
+- Uses only the Python standard library
+
+### Files
+- `organizer.py` - main script that organizes the files
+- `make_test_files.py` - creates sample files for testing the organizer
+- `organizer_log.txt` - log of the files that were moved
+
+### How to Run
+
+1. Create sample files (optional):
+
+python make_test_files.py
+
+2. Run the organizer:
+
+python organizer.py
