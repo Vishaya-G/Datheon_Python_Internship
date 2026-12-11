@@ -51,9 +51,11 @@ A Python script that automatically sorts files in a folder into subfolders based
 ### How to Run
 
 1. Create sample files (optional):
-
+```
 python make_test_files.py
+```
 
 2. Run the organizer:
-
+```
 python organizer.py
+```
