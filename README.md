@@ -59,3 +59,12 @@ python make_test_files.py
 ```
 python organizer.py
 ```
+### Screenshots
+
+
+![Before](Before.png).
+
+
+
+
+![After](After.png).
